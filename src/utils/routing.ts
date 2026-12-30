@@ -1,7 +1,7 @@
 import type { ComputedRoute, RouteLeg, WalkPace, Waypoint } from '../types/moscow';
 import { computeWalkSeconds, haversineMeters } from './geo';
 
-const FOOT_ROUTERS = [
+const DIRECT_FOOT_ROUTERS = [
   'https://routing.openstreetmap.de/routed-foot/route/v1/foot',
   'https://router.project-osrm.org/route/v1/foot',
 ];
@@ -15,11 +15,19 @@ export async function calculateWalkingRoute(
 
   const coordsStr = waypoints.map((w) => `${w.lng.toFixed(6)},${w.lat.toFixed(6)}`).join(';');
 
-  for (const baseUrl of FOOT_ROUTERS) {
+  const candidateUrls = [
+    `/api/route?coords=${encodeURIComponent(coordsStr)}`,
+    ...DIRECT_FOOT_ROUTERS.map(
+      (base) => `${base}/${coordsStr}?overview=full&geometries=geojson&steps=false`
+    ),
+  ];
+
+  for (const url of candidateUrls) {
     try {
-      const url = `${baseUrl}/${coordsStr}?overview=full&geometries=geojson&steps=false`;
       const res = await fetch(url, { signal });
       if (!res.ok) continue;
+      const ct = res.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) continue;
       const json = await res.json();
       const route = json?.routes?.[0];
       if (!route?.geometry?.coordinates?.length) continue;

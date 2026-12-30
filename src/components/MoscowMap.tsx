@@ -622,7 +622,7 @@ export const MoscowMap = forwardRef<MoscowMapHandle, MoscowMapProps>(
           layout: {
             'symbol-placement': 'line',
             'symbol-spacing': 250,
-            'text-field': ['concat', '🎄 ', ['get', 'ref']],
+            'text-field': ['concat', 'НГ ', ['get', 'ref']],
             'text-font': ['Noto Sans Bold'],
             'text-size': 11,
           },
