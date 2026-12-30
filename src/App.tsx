@@ -543,7 +543,7 @@ export function App() {
             className={`glass-chip ${layers.newYearMode ? 'active-festive' : ''}`}
             onClick={() => handleToggleLayer('newYearMode')}
           >
-            <Sparkles size={14} /> Новый год 2026
+            <Sparkles size={14} /> Новый год 2027
           </button>
           <button
             className={`glass-chip ${layers.landmarks ? 'active' : ''}`}

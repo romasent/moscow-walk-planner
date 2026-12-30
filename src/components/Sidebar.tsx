@@ -262,7 +262,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           </div>
           <div>
             <h1>Москва Пешком</h1>
-            <p>Спутник · 3D · Метро · Ночные 2026</p>
+            <p>Уличные прогулки · Спутник 3D · 2027</p>
           </div>
         </div>
         <button className="mini-btn" onClick={onCollapse} title="Свернуть панель">
@@ -1110,7 +1110,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     : '#fbbf24';
               const badgeText =
                 walk.theme === 'newyear'
-                  ? '🎄 Новый год 2026'
+                  ? '🎄 Новый год 2027'
                   : walk.theme === 'night'
                     ? '🌙 Ночная прогулка'
                     : '🚶 Дневная прогулка';

@@ -31,6 +31,7 @@
     "./photos/stoleshnikov.jpg"
   ],
   "old-arbat": [
+    "./photos/old-arbat-festive.jpg",
     "./photos/old-arbat.jpg"
   ],
   "christ-saviour": [
@@ -161,5 +162,84 @@
   ],
   "street-moscow-winter-generic": [
     "./photos/street-moscow-winter-generic.jpg"
+  ],
+  "tverskaya-square": [
+    "./photos/tverskaya-square.jpg"
+  ],
+  "revolution-square": [
+    "./photos/revolution-square.jpg"
+  ],
+  "lubyanka-square": [
+    "./photos/lubyanka-square.jpg"
+  ],
+  "gogolevsky-blvd": [
+    "./photos/gogolevsky-blvd.jpg",
+    "./photos/gogolevsky-blvd-2.jpg"
+  ],
+  "nikitsky-blvd": [
+    "./photos/nikitsky-blvd.jpg"
+  ],
+  "new-arbat": [
+    "./photos/new-arbat.jpg"
+  ],
+  "tsvetnoy-blvd": [
+    "./photos/tsvetnoy-blvd.jpg"
+  ],
+  "triumfalnaya-sq": [
+    "./photos/triumfalnaya-sq.jpg"
+  ],
+  "sklif-square": [
+    "./photos/sklif-square.jpg"
+  ],
+  "leninka-square": [
+    "./photos/leninka-square.jpg"
+  ],
+  "rozhdestvenka": [
+    "./photos/rozhdestvenka.jpg"
+  ],
+  "petrovka-st": [
+    "./photos/petrovka-st.jpg",
+    "./photos/petrovka-st-2.jpg"
+  ],
+  "tretyakovsky-proezd": [
+    "./photos/tretyakovsky-proezd.jpg"
+  ],
+  "pokrovka-st": [
+    "./photos/pokrovka-st.jpg",
+    "./photos/pokrovka-st-2.jpg"
+  ],
+  "pokrovsky-blvd": [
+    "./photos/pokrovsky-blvd.jpg",
+    "./photos/pokrovsky-blvd-2.jpg"
+  ],
+  "bersenevskaya-emb": [
+    "./photos/bersenevskaya-emb.jpg"
+  ],
+  "sofiyskaya-emb": [
+    "./photos/sofiyskaya-emb.jpg"
+  ],
+  "andreevsky-bridge": [],
+  "bauman-garden": [
+    "./photos/bauman-garden.jpg"
+  ],
+  "rostokino-bears": [
+    "./photos/rostokino-bears.jpg"
+  ],
+  "khodynskoye-pole": [
+    "./photos/khodynskoye-pole.jpg"
+  ],
+  "zabelina-st": [],
+  "bolshaya-nikitskaya": [
+    "./photos/bolshaya-nikitskaya.jpg"
+  ],
+  "bolotnaya-luzhkov": [
+    "./photos/bolotnaya-luzhkov.jpg"
+  ],
+  "malaya-bronnaya": [
+    "./photos/malaya-bronnaya.jpg"
+  ],
+  "prechistenka-st": [
+    "./photos/prechistenka-st.jpg",
+    "./photos/prechistenka-st-2.jpg"
   ]
 }

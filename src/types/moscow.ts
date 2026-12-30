@@ -3,13 +3,13 @@ export type MapStyleMode = 'hybrid' | 'satellite' | 'evening';
 export type WalkPace = 'leisurely' | 'normal' | 'brisk';
 
 export type LandmarkCategory =
-  | 'architecture'
+  | 'newyear'
   | 'pedestrian'
-  | 'parks'
+  | 'embankments'
   | 'viewpoints'
-  | 'museums'
-  | 'night'
-  | 'newyear';
+  | 'parks'
+  | 'architecture'
+  | 'night';
 
 export interface MetroStation {
   id: string;

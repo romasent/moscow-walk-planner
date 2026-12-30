@@ -226,7 +226,7 @@ export const LandmarkDetailCard: React.FC<LandmarkDetailCardProps> = ({
               >
                 <Sparkles size={15} style={{ flexShrink: 0, color: '#fda4af' }} />
                 <span>
-                  <strong>Новогоднее оформление 2026:</strong> {landmark.newYearHighlight}
+                  <strong>Украшение к Новому году 2027:</strong> {landmark.newYearHighlight}
                 </span>
               </div>
             )}
