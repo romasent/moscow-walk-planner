@@ -1,0 +1,18 @@
+{
+  "name": "Москва Пешком — Планировщик прогулок",
+  "short_name": "Москва Пешком",
+  "description": "Спутниковая 3D-карта прогулок по Москве: пешеходные улицы, всё метро, МЦК, МЦД, 18 ночных автобусов и новогодние маршруты 2026/27.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#060b16",
+  "theme_color": "#0a1020",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

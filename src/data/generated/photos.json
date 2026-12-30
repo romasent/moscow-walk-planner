@@ -1,0 +1,165 @@
+{
+  "red-square": [
+    "./photos/red-square.jpg"
+  ],
+  "gum-rink": [
+    "./photos/gum-rink.jpg"
+  ],
+  "st-basil": [
+    "./photos/st-basil.jpg"
+  ],
+  "zaryadye": [
+    "./photos/zaryadye.jpg"
+  ],
+  "manege-square": [
+    "./photos/manege-square.jpg"
+  ],
+  "nikolskaya": [
+    "./photos/nikolskaya.jpg"
+  ],
+  "bolshoi-theatre": [
+    "./photos/bolshoi-theatre.jpg"
+  ],
+  "kuznetsky-most": [
+    "./photos/kuznetsky-most.jpg"
+  ],
+  "kamergersky": [
+    "./photos/kamergersky.jpg",
+    "./photos/kamergersky-2.jpg"
+  ],
+  "stoleshnikov": [
+    "./photos/stoleshnikov.jpg"
+  ],
+  "old-arbat": [
+    "./photos/old-arbat.jpg"
+  ],
+  "christ-saviour": [
+    "./photos/christ-saviour.jpg"
+  ],
+  "ges-2": [
+    "./photos/ges-2.jpg"
+  ],
+  "tretyakov": [
+    "./photos/tretyakov.jpg"
+  ],
+  "pyatnitskaya": [
+    "./photos/pyatnitskaya.jpg"
+  ],
+  "krymskaya-emb": [
+    "./photos/krymskaya-emb.jpg"
+  ],
+  "gorky-park": [
+    "./photos/gorky-park.jpg"
+  ],
+  "neskuchny": [
+    "./photos/neskuchny.jpg"
+  ],
+  "vorobyovy-gory": [
+    "./photos/vorobyovy-gory.jpg"
+  ],
+  "msu-main": [
+    "./photos/msu-main.jpg"
+  ],
+  "novodevichy": [
+    "./photos/novodevichy.jpg"
+  ],
+  "patriarch-ponds": [
+    "./photos/patriarch-ponds.jpg"
+  ],
+  "tverskaya-pushkin": [
+    "./photos/tverskaya-pushkin.jpg"
+  ],
+  "chistye-prudy": [
+    "./photos/chistye-prudy.jpg"
+  ],
+  "khitrovka": [
+    "./photos/khitrovka.jpg"
+  ],
+  "kitay-gorod-hub": [
+    "./photos/kitay-gorod-hub.jpg"
+  ],
+  "cdm-lubyanka": [
+    "./photos/cdm-lubyanka.jpg"
+  ],
+  "kotelnicheskaya": [
+    "./photos/kotelnicheskaya.jpg"
+  ],
+  "hermitage-garden": [
+    "./photos/hermitage-garden.jpg",
+    "./photos/hermitage-garden-2.jpg"
+  ],
+  "vdnh-arch": [
+    "./photos/vdnh-arch.jpg"
+  ],
+  "ostankino-tower": [
+    "./photos/ostankino-tower.jpg"
+  ],
+  "moscow-city": [
+    "./photos/moscow-city.jpg"
+  ],
+  "poklonnaya-gora": [
+    "./photos/poklonnaya-gora.jpg"
+  ],
+  "pushkin-museum": [
+    "./photos/pushkin-museum.jpg"
+  ],
+  "bolshaya-dmitrovka": [
+    "./photos/bolshaya-dmitrovka.jpg",
+    "./photos/bolshaya-dmitrovka-2.jpg"
+  ],
+  "myasnitskaya": [
+    "./photos/myasnitskaya.jpg"
+  ],
+  "ran-viewpoint": [
+    "./photos/ran-viewpoint.jpg",
+    "./photos/ran-viewpoint-2.jpg"
+  ],
+  "aptekarsky-ogorod": [
+    "./photos/aptekarsky-ogorod.jpg"
+  ],
+  "sokolniki": [
+    "./photos/sokolniki.jpg",
+    "./photos/sokolniki-2.jpg"
+  ],
+  "tsaritsyno": [
+    "./photos/tsaritsyno.jpg"
+  ],
+  "kolomenskoye": [
+    "./photos/kolomenskoye.jpg"
+  ],
+  "shkolnaya-st": [
+    "./photos/shkolnaya-st.jpg",
+    "./photos/shkolnaya-st-2.jpg"
+  ],
+  "north-river-terminal": [
+    "./photos/north-river-terminal.jpg"
+  ],
+  "street-tretyakovsky": [
+    "./photos/street-tretyakovsky.jpg"
+  ],
+  "street-vetoshny": [
+    "./photos/street-vetoshny.jpg"
+  ],
+  "street-klimentovsky": [
+    "./photos/street-klimentovsky.jpg"
+  ],
+  "street-lavrushinsky": [
+    "./photos/street-lavrushinsky.jpg"
+  ],
+  "street-tverskaya-festive": [
+    "./photos/street-tverskaya-festive.jpg",
+    "./photos/street-tverskaya-festive-2.jpg"
+  ],
+  "street-boulevard-ring": [
+    "./photos/street-boulevard-ring.jpg"
+  ],
+  "street-kosmonavtov": [
+    "./photos/street-kosmonavtov.jpg"
+  ],
+  "street-khodynsky": [
+    "./photos/street-khodynsky.jpg"
+  ],
+  "street-moscow-winter-generic": [
+    "./photos/street-moscow-winter-generic.jpg"
+  ]
+}
